@@ -1,122 +1,97 @@
-import { useState } from 'react'
-import heroImg from './assets/hero.png'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import './App.css'
+
+import "./App.css";
 
 function App() {
-  const [count, setCount] = useState(0)
-
   return (
-    <>
-      <section id="center">
-        <div className="hero">
-          <img src={heroImg} className="base" width="170" height="179" alt="" />
-          <img src={reactLogo} className="framework" alt="React logo" />
-          <img src={viteLogo} className="vite" alt="Vite logo" />
+    <div className="app">
+
+      {/* Navigation Bar */}
+      <nav className="navbar">
+        <div className="logo">
+          Nearby<span>To-Let</span>
         </div>
-        <div>
-          <h1>Get started</h1>
-          <p>
-            Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
+
+        <div className="nav-links">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </div>
+
+        <div className="nav-buttons">
+          <button className="login-btn">Login</button>
+          <button className="signup-btn">Sign Up</button>
+        </div>
+      </nav>
+
+      {/* Hero Section */}
+      <main id="home" className="hero">
+        <div className="hero-content">
+          <p className="tagline">YOUR NEXT HOME IS CLOSER</p>
+
+          <h1>
+            Find Your Perfect
+            <span> Home Nearby.</span>
+          </h1>
+
+          <p className="description">
+            Discover nearby rental houses that match your budget,
+            lifestyle and preferences. Connect directly with owners.
           </p>
+
+          <div className="hero-buttons">
+            <button className="primary-btn">
+              Find a House
+            </button>
+
+            <button className="secondary-btn">
+              List Your Property
+            </button>
+          </div>
+
+          <div className="features">
+            <div>
+              <h3>Location Based</h3>
+              <p>Find houses nearby</p>
+            </div>
+
+            <div>
+              <h3>Direct Contact</h3>
+              <p>Talk to owners</p>
+            </div>
+
+            <div>
+              <h3>Verified Users</h3>
+              <p>Phone verification</p>
+            </div>
+          </div>
         </div>
-        <button
-          type="button"
-          className="counter"
-          onClick={() => setCount((count) => count + 1)}
-        >
-          Count is {count}
-        </button>
+
+        <div className="hero-image">
+          <img
+            src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1000"
+            alt="Beautiful rental house"
+          />
+        </div>
+      </main>
+
+      {/* About Section */}
+      <section id="about" className="about">
+        <h2>Finding a home should be simple.</h2>
+        <p>
+          Nearby To-Let helps house seekers discover rental
+          properties and helps owners connect with suitable tenants.
+        </p>
       </section>
 
-      <div className="ticks"></div>
+      {/* Footer */}
+      <footer id="contact">
+        <h2>Nearby To-Let</h2>
+        <p>Find your next home, closer to you.</p>
+        <p>© 2027 Nearby To-Let. All rights reserved.</p>
+      </footer>
 
-      <section id="next-steps">
-        <div id="docs">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#documentation-icon"></use>
-          </svg>
-          <h2>Documentation</h2>
-          <p>Your questions, answered</p>
-          <ul>
-            <li>
-              <a href="https://vite.dev/" target="_blank">
-                <img className="logo" src={viteLogo} alt="" />
-                Explore Vite
-              </a>
-            </li>
-            <li>
-              <a href="https://react.dev/" target="_blank">
-                <img className="button-icon" src={reactLogo} alt="" />
-                Learn more
-              </a>
-            </li>
-          </ul>
-        </div>
-        <div id="social">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#social-icon"></use>
-          </svg>
-          <h2>Connect with us</h2>
-          <p>Join the Vite community</p>
-          <ul>
-            <li>
-              <a href="https://github.com/vitejs/vite" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#github-icon"></use>
-                </svg>
-                GitHub
-              </a>
-            </li>
-            <li>
-              <a href="https://chat.vite.dev/" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#discord-icon"></use>
-                </svg>
-                Discord
-              </a>
-            </li>
-            <li>
-              <a href="https://x.com/vite_js" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#x-icon"></use>
-                </svg>
-                X.com
-              </a>
-            </li>
-            <li>
-              <a href="https://bsky.app/profile/vite.dev" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#bluesky-icon"></use>
-                </svg>
-                Bluesky
-              </a>
-            </li>
-          </ul>
-        </div>
-      </section>
-
-      <div className="ticks"></div>
-      <section id="spacer"></section>
-    </>
-  )
+    </div>
+  );
 }
 
-export default App
+export default App;
