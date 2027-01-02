@@ -4,8 +4,9 @@ import './App.css';
 import { Routes, Route, useNavigate } from 'react-router-dom';
 
 import RoleSelection from './pages/roleselection';
-import OwnerRegistration from './pages/ownerregistration';
-import TenantRegistration from './pages/tenantregistration';
+
+import OwnerRegistration from './pages/owner_reg';
+
 
 function App() {
   const navigate = useNavigate();
@@ -117,17 +118,18 @@ function App() {
       {/* Role Selection Page */}
       <Route path="/roles" element={<RoleSelection />} />
 
-      {/* Owner Registration Page */}
-      <Route
-        path="/owner-registration"
-        element={<OwnerRegistration />}
-      />
 
-      {/* Tenant Registration Page */}
+       {/* Owner Registration */}
       <Route
-        path="/tenant-registration"
-        element={<TenantRegistration />}
-      />
+        path="/owner/register"
+        element={<OwnerRegistration />}/>
+
+
+
+
+
+      
+      
 
     </Routes>
   );
